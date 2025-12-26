@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>人類圖深度解析 | Human Design Deep Decoder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Noto Sans TC', 'sans-serif'],
+              serif: ['Noto Serif TC', 'serif'],
+            },
+            colors: {
+              cream: '#fdfbf7',
+              wood: {
+                800: '#4a3b32', // Dark brown for text
+                900: '#2d241f',
+              },
+              sand: {
+                50: '#f9f6f1',
+                100: '#f0e6d6',
+                200: '#e6d3b3',
+                300: '#dcb697', // Gradient light
+                400: '#c08e68', // Gradient dark
+                500: '#a67c52',
+              },
+              terracotta: {
+                500: '#a34045', // Primary button color
+                600: '#8e353a',
+                700: '#752a2e',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background: #fdfbf7;
+        color: #4a3b32;
+        min-height: 100vh;
+      }
+      /* Custom scrollbar for the report */
+      .report-content::-webkit-scrollbar {
+        width: 8px;
+      }
+      .report-content::-webkit-scrollbar-track {
+        background: #f0e6d6;
+      }
+      .report-content::-webkit-scrollbar-thumb {
+        background: #dcb697;
+        border-radius: 4px;
+      }
+      .report-content::-webkit-scrollbar-thumb:hover {
+        background: #c08e68;
+      }
+      @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0px); }
+      }
+      .animate-float {
+        animation: float 6s ease-in-out infinite;
+      }
+      .animate-fade-in {
+        animation: fadeIn 0.5s ease-out forwards;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
